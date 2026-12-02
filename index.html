@@ -60,6 +60,11 @@ textarea.field{min-height:95px;resize:vertical}
 footer{margin:22px 0 0;color:var(--dim);font-size:12px}
 @media(max-width:740px){.layout{grid-template-columns:1fr}.panel.wide{grid-column:1}.form-grid{grid-template-columns:1fr}.full{grid-column:1}.clockbar{width:100%}.item{flex-wrap:wrap}.timer{font-size:clamp(38px,12vw,62px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Studio Niko Cinematic System v2 — native CSS */
+:root{--sn-bg:#07131c;--sn-panel:#10232e;--sn-line:#345261;--sn-text:#f2f7f7;--sn-muted:#adbec7;--sn-accent:#80e4d9;--sn-gold:#e9bf7b;--sn-radius:16px}
+:root{--bg:var(--sn-bg);--panel:var(--sn-panel);--line:var(--sn-line);--fg:var(--sn-text);--dim:var(--sn-muted);--cyan:var(--sn-accent);--gold:var(--sn-gold)}.panel{background:linear-gradient(145deg,#142c36,var(--sn-panel));border-radius:var(--sn-radius)}.clockbar span{background:var(--sn-panel)}.btn.primary{background:var(--sn-gold);border-color:var(--sn-gold);color:var(--sn-bg)}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline-color:var(--sn-gold)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button:focus-visible{transition:none}}
 </style>
 </head>
 <body>
